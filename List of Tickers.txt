@@ -1,0 +1,2 @@
+stock_tickers = ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA"]
+crypto_tickers = ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "ADA-USD"]
